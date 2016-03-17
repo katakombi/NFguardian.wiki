@@ -5,11 +5,11 @@ NFguardian let you setup a personal router which blocks out malicious sites from
 
 ## Requirements
 * Linux x86_64 machine with git installed (just needed for building the firmware image)
-* TpLink TL WR-1043-ND router hardware (get it 2nd-hand on EBay for ~20$)
+* Tp-Link TL WR-1043-ND router hardware (get it 2nd-hand on EBay for ~20$)
 
 ## Usage
-* Power the device, connect WAN and modem via cable and switch port 1 with your PC
-* Connect to the stock firmware. Upload and flash the firmware image (factory)
-* Reboot & connect to 'CrazySSID' with password 'CrazyPwd'
-* Ad- and pornsite-blocking should work out of the box
-* Open https://192.168.1.1 in your browser in order to configure the router (first accept the certificate)
+* Power the device and connect vswitch port 1 with your PC via cable.
+* Connect to the stock firmware. Upload and flash the firmware image (factory build).
+* Reboot & connect WAN and modem via cable. Connect to 'CrazySSID' with password 'CrazyPwd'.
+* Ad- and pornsite-blocking should work out of the box.
+* Open https://192.168.1.1 in your browser in order to configure the router (first accept the certificate).

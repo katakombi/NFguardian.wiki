@@ -11,6 +11,6 @@ NFguardian let you setup a personal router which blocks out malicious sites from
 * Power the device and connect vswitch port 1 with your PC via cable.
 * Connect to the stock firmware. Upload and flash the firmware image (factory build).
 * Remove cable from PC and connect to 'CrazySSID' with password 'CrazyPwd'.
-* Open https://192.168.1.1 in your browser in order to configure the router (first accept the certificate).
+* Open https://192.168.1.1 in order to configure the router (first accept the certificate).
 * Connect WAN and modem via cable to get internet access.
 * Ad- and pornsite-blocking should work out of the box. 
